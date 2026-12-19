@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <style>
+    .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+    .pulse{animation:pu 1.6s ease-in-out infinite}@keyframes pu{50%{opacity:.3}}
+    .beat{animation:bt 1.4s ease-in-out infinite;transform-origin:420px 74px}@keyframes bt{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(1)}}
+    .gate{animation:gt 3s ease-in-out infinite;transform-origin:918px 92px}@keyframes gt{0%,30%{transform:rotate(0)}50%,80%{transform:rotate(-70deg)}100%{transform:rotate(0)}}
+  </style>
+  <defs><clipPath id="c1"><rect x="0" y="0" width="488" height="300" rx="20"/></clipPath><clipPath id="c2"><rect x="512" y="0" width="488" height="300" rx="20"/></clipPath></defs>
+
+  <!-- card 1: hospital -->
+  <g clip-path="url(#c1)">
+    <rect width="488" height="300" fill="#ffffff"/>
+    <circle class="fl" cx="430" cy="40" r="110" fill="#fce7f3"/>
+    <g class="beat"><path d="M420 104 C380 78 372 50 392 38 C406 30 418 38 420 48 C422 38 434 30 448 38 C468 50 460 78 420 104 Z" fill="#f472b6"/>
+      <rect x="415" y="50" width="10" height="34" rx="2" fill="#fff"/><rect x="403" y="62" width="34" height="10" rx="2" fill="#fff"/></g>
+  </g>
+  <rect x="1" y="1" width="486" height="298" rx="19" fill="none" stroke="#f3e8ff" stroke-width="2"/>
+  <g class="f">
+    <rect x="28" y="28" width="150" height="30" rx="15" fill="#dcfce7"/>
+    <circle cx="46" cy="43" r="5" fill="#16a34a"/>
+    <text x="58" y="48" font-size="13" font-weight="800" fill="#15803d" letter-spacing="1.5">COMPLETED</text>
+    <text x="28" y="160" font-size="29" font-weight="800" fill="#1e1b4b">Hospital Management</text>
+    <text x="28" y="196" font-size="29" font-weight="800" fill="#1e1b4b">System</text>
+    <text x="28" y="232" font-size="16" fill="#64748b">Keeps track of patients, doctors and</text>
+    <text x="28" y="254" font-size="16" fill="#64748b">appointments in one place.</text>
+  </g>
+
+  <!-- card 2: gatepass -->
+  <g clip-path="url(#c2)">
+    <rect x="512" width="488" height="300" fill="#ffffff"/>
+    <circle class="fl" cx="942" cy="40" r="110" fill="#ede9fe"/>
+    <rect x="900" y="60" width="14" height="60" rx="3" fill="#1e1b4b"/>
+    <g class="gate"><rect x="914" y="86" width="70" height="12" rx="6" fill="#a855f7"/><rect x="930" y="86" width="10" height="12" fill="#fff"/><rect x="954" y="86" width="10" height="12" fill="#fff"/></g>
+    <rect x="836" y="64" width="44" height="56" rx="6" fill="#fff" stroke="#1e1b4b" stroke-width="3"/>
+    <circle cx="858" cy="82" r="8" fill="#f9a8d4"/><rect x="846" y="96" width="24" height="5" rx="2" fill="#c4b5fd"/><rect x="846" y="106" width="16" height="5" rx="2" fill="#c4b5fd"/>
+  </g>
+  <rect x="513" y="1" width="486" height="298" rx="19" fill="none" stroke="#f3e8ff" stroke-width="2"/>
+  <g class="f">
+    <rect x="540" y="28" width="160" height="30" rx="15" fill="#fef3c7"/>
+    <circle cx="558" cy="43" r="5" fill="#d97706" class="pulse"/>
+    <text x="570" y="48" font-size="13" font-weight="800" fill="#b45309" letter-spacing="1.5">IN PROGRESS</text>
+    <text x="540" y="160" font-size="29" font-weight="800" fill="#1e1b4b">GatePass UET</text>
+    <text x="540" y="196" font-size="16" fill="#64748b">Campus visitor gate pass system with</text>
+    <text x="540" y="218" font-size="16" fill="#64748b">blocked lists and pass expiry times.</text>
+    <g font-size="13" font-weight="700">
+      <rect x="540" y="240" width="100" height="28" rx="14" fill="#fce7f3"/><text x="590" y="259" text-anchor="middle" fill="#be185d">Java Swing</text>
+      <rect x="648" y="240" width="64" height="28" rx="14" fill="#ede9fe"/><text x="680" y="259" text-anchor="middle" fill="#6d28d9">JDBC</text>
+      <rect x="720" y="240" width="72" height="28" rx="14" fill="#dbeafe"/><text x="756" y="259" text-anchor="middle" fill="#1d4ed8">MySQL</text>
+    </g>
+  </g>
+</svg>

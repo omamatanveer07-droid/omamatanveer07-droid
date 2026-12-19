@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient>
+    <clipPath id="c"><rect width="1000" height="280" rx="24"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#7c3aed"/></pattern>
+  </defs>
+  <style>
+    .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .a{animation:fl 7s ease-in-out infinite}.b{animation:fl 9s ease-in-out infinite reverse}.c{animation:fl 5s ease-in-out infinite}
+    @keyframes fl{50%{transform:translateY(-10px)}}
+    .type{animation:ty 3s steps(36) .4s both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    .cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+    .sp{animation:sp 2.4s ease-in-out infinite;transform-origin:812px 132px}@keyframes sp{50%{transform:scale(.7) rotate(45deg)}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#dots)" opacity=".06"/>
+    <g class="a"><circle cx="890" cy="50" r="150" fill="#ddd6fe"/></g>
+    <g class="b"><circle cx="760" cy="270" r="90" fill="#fbcfe8"/></g>
+    <g class="c"><circle cx="985" cy="230" r="60" fill="#a7f3d0"/></g>
+    <circle cx="660" cy="70" r="12" fill="#f9a8d4" class="c"/>
+    <!-- laptop -->
+    <g transform="translate(800 92)"><g class="a">
+      <rect x="0" y="0" width="150" height="96" rx="10" fill="#ffffff" stroke="#1e1b4b" stroke-width="4"/>
+      <rect x="12" y="12" width="126" height="72" rx="4" fill="#ede9fe"/>
+      <text x="75" y="44" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#7c3aed">&lt;/&gt;</text>
+      <rect x="30" y="56" width="60" height="6" rx="3" fill="#c4b5fd"/><rect x="30" y="68" width="88" height="6" rx="3" fill="#f9a8d4"/>
+      <path d="M-14 96 H164 L152 112 H-2 Z" fill="#1e1b4b"/>
+    </g></g>
+    <path class="sp" d="M812 112 L817 127 L832 132 L817 137 L812 152 L807 137 L792 132 L807 127 Z" fill="#f472b6"/>
+  </g>
+  <rect x="1" y="1" width="998" height="278" rx="23" fill="none" stroke="#e9d5ff" stroke-width="2"/>
+  <g class="f">
+    <rect x="50" y="42" width="270" height="34" rx="17" fill="#f5f3ff" stroke="#c4b5fd"/>
+    <circle cx="70" cy="59" r="5" fill="#a855f7"/>
+    <text x="84" y="65" font-size="15" font-weight="700" fill="#7c3aed" letter-spacing="2">UET LAHORE · CYBER SECURITY</text>
+    <text x="46" y="150" font-size="68" font-weight="800" fill="#1e1b4b">Omama <tspan fill="#a855f7">Tanveer</tspan></text>
+    <text x="50" y="192" font-size="23" font-weight="600" fill="#64748b">Cybersecurity Student · Aspiring Developer</text>
+  </g>
+  <g class="m">
+    <g class="type"><text x="50" y="242" font-size="19" fill="#db2777">&gt; learning to build and protect software</text></g>
+    <rect class="cur" x="505" y="226" width="10" height="21" fill="#db2777"/>
+  </g>
+</svg>
