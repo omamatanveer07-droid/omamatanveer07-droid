@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Omama Tanveer — Cybersecurity Student" />
+  <img src="https://raw.githubusercontent.com/omamatanveer07-droid/omamatanveer07-droid/main/assets/banner.svg?v=2" width="100%" alt="Omama Tanveer — Cybersecurity Student" />
 </p>
 
 ### 🌸 About me
